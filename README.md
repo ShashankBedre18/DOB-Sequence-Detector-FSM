@@ -41,3 +41,8 @@ is detected in the serial input bitstream.
 ## RTL Schematic
 
 ![RTL Schematic](rtl_schematic.png)
+
+
+## FSM State Diagram
+
+![FSM State Diagram](fsm_diagram.png)

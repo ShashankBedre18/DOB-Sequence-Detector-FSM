@@ -1,2 +1,33 @@
-# DOB-Sequence-Detector-FSM
-Design and verification of a 9-bit overlapping Mealy FSM sequence detector using Verilog HDL and Xilinx Vivado.
+
+# DOB Sequence Detector Using FSM
+
+A 9-bit overlapping sequence detector designed using
+a Mealy FSM in Verilog HDL.
+
+## Target Sequence
+
+- Month: 10 → 1010
+- Date: 23 → 10111
+- Sequence: 101010111
+
+## Features
+
+- Mealy FSM with 9 states
+- Overlapping sequence detection
+- Active-high synchronous reset
+- Three-block FSM design
+
+## Files
+
+- `rtl/dob_detector.v` - Design code
+- `tb/dob_detector_tb.v` - Testbench
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+## Simulation
+
+The output becomes high when the target sequence
+is detected in the serial input bitstream.

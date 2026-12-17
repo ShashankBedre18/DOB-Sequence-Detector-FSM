@@ -31,3 +31,13 @@ a Mealy FSM in Verilog HDL.
 
 The output becomes high when the target sequence
 is detected in the serial input bitstream.
+
+
+## Simulation Waveform
+
+![Vivado Simulation](simulation_waveform.png)
+
+
+## RTL Schematic
+
+![RTL Schematic](rtl_schematic.png)
